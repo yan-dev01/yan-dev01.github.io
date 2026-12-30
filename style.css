@@ -571,3 +571,83 @@ nav a,
 section p {
     color: #b5b5b5;
 }
+.hero-art img {
+    object-fit: contain;
+    background: #0a0a0a;
+    filter: none;
+}
+.hero-art {
+    background: none;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+.hero-art img {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    object-fit: contain;
+    filter: none;
+}
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(40px, 5vw, 72px);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.045em;
+    color: #e8e8e8;
+    margin: 24px 0;
+}
+
+.hero h1 .surname {
+    color: #b0b0b0;
+}
+
+.hero h1 .name-dot {
+    color: #737373;
+}
+.hero h1,
+.hero h1 .surname,
+.hero h1 .name-dot {
+    color: #737373;
+}
+.hero-art img {
+    mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 75%,
+        transparent 100%
+    );
+}
+.hero h1,
+.hero h1 .surname,
+.hero h1 .name-dot {
+    color: #b0b0b0;
+}
+nav {
+    align-items: center;
+    gap: 26px;
+}
+
+nav a {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    color: #b0b0b0;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+nav a[href="#contact"] {
+    border: 1px solid #737373;
+    padding: 10px 20px;
+    color: #e8e8e8;
+}
+
+nav a[href="#contact"]:hover {
+    background: #e8e8e8;
+    color: #0a0a0a;
+}
