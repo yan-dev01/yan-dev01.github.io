@@ -23,3 +23,14 @@ if ('IntersectionObserver' in window && !reduceMotion) {
         observer.observe(element);
     });
 }
+const discordButton = document.getElementById('copy-discord');
+const feedback = document.getElementById('copy-feedback');
+
+discordButton.addEventListener('click', async () => {
+    try {
+        await navigator.clipboard.writeText('mylastpromisefy');
+        feedback.textContent = 'Username copiado!';
+    } catch {
+        feedback.textContent = 'Discord: mylastpromisefy';
+    }
+});

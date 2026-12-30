@@ -2,8 +2,20 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yan — Software Developer</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Yan.dev — Adryan Freitas | Software Developer</title>
+
+    <meta name="description"
+          content="Portfólio de Adryan Freitas, formado em Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web e soluções digitais.">
+
+    <meta name="theme-color" content="#0a0a0a">
+
+    <link rel="icon"
+          href="https://github.com/yan-dev01.png">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,29 +34,84 @@
 
     <main>
         <section class="hero">
-            <span>Software Developer · Brazil</span>
+    <div class="hero-copy">
+        <span class="eyebrow">
+            Software Developer // Brazil
+        </span>
 
-            <h1>Adryan Freitas<span>.</span></h1>
+        <h1>
+            Adryan<br>
+            Freitas<span>.</span>
+        </h1>
 
-            <p>
-                Desenvolvendo experiências digitais
-                e soluções para problemas reais.
-            </p>
+        <p>
+            Desenvolvendo experiências digitais
+            e soluções para problemas reais.
+        </p>
 
+        <div class="hero-actions">
             <a class="button" href="#projects">
                 Explorar projetos
             </a>
-        </section>
+
+            <a class="secondary-button"
+               href="https://github.com/yan-dev01">
+                GitHub
+            </a>
+        </div>
+    </div>
+
+    <figure class="hero-art">
+        <img src="https://github.com/yan-dev01.png"
+             alt="Avatar de mangá do Yan">
+    </figure>
+</section>
 
         <section id="about">
-            <h2>Sobre mim</h2>
+    <h2>Sobre mim</h2>
+
+    <div class="about-grid">
+
+        <div class="about-text">
+            <p>
+                Sou Adryan Freitas, também conhecido como Yan.
+                Formado em Análise e Desenvolvimento de Sistemas
+                pela Universidade Cruzeiro do Sul.
+            </p>
 
             <p>
-                Formado em Análise e Desenvolvimento de Sistemas,
-                com foco em desenvolvimento web, bancos de dados
-                e soluções digitais.
+                Tenho interesse em desenvolvimento web,
+                bancos de dados e soluções digitais,
+                além de experiência prática em manutenção
+                e suporte de computadores.
             </p>
-        </section>
+
+            <p>
+                Meu objetivo é desenvolver aplicações
+                funcionais, intuitivas e alinhadas às
+                necessidades de cada negócio.
+            </p>
+        </div>
+
+        <div class="about-info">
+            <div>
+                <span>FORMAÇÃO</span>
+                <strong>Análise e Desenvolvimento de Sistemas</strong>
+            </div>
+
+            <div>
+                <span>LOCALIZAÇÃO</span>
+                <strong>São Paulo, Brasil</strong>
+            </div>
+
+            <div>
+                <span>ÁREA DE ATUAÇÃO</span>
+                <strong>Desenvolvimento Web e TI</strong>
+            </div>
+        </div>
+
+    </div>
+</section>
 <section id="skills">
     <h2>Tech Stack</h2>
 
@@ -60,18 +127,36 @@
 </section>
 
         <section id="projects">
-            <h2>Projetos</h2>
+    <h2>Projetos selecionados</h2>
 
-            <article>
-                <h3>Adega Kel&Ci</h3>
-                <p>Plataforma web para comércio.</p>
-            </article>
+    <article class="project-card">
+        <span class="project-status">Em desenvolvimento</span>
 
-            <article>
-                <h3>RH Hub Universo</h3>
-                <p>Projeto voltado à gestão de recursos humanos.</p>
-            </article>
-        </section>
+        <h3>Adega Kel&Ci</h3>
+
+        <p>
+            Aplicação web voltada ao comércio, com foco
+            na digitalização de pedidos e operações comerciais.
+        </p>
+
+        <div class="project-tech">
+            <span>Next.js</span>
+            <span>TypeScript</span>
+            <span>Tailwind CSS</span>
+        </div>
+    </article>
+
+    <article class="project-card">
+        <span class="project-status">Em desenvolvimento</span>
+
+        <h3>RH Hub Universo</h3>
+
+        <p>
+            Projeto de sistema voltado à organização
+            e gestão de recursos humanos.
+        </p>
+    </article>
+</section>
 <section id="services">
     <h2>Serviços</h2>
 
@@ -93,12 +178,37 @@
     </div>
 </section>
         <section id="contact">
-            <h2>Vamos conversar?</h2>
 
-            <a href="https://github.com/yan-dev01">
-                GitHub
-            </a>
-        </section>
+    <h2>Vamos construir<br>algo juntos.</h2>
+
+    <p>
+        Entre em contato para projetos, colaborações
+        e oportunidades profissionais.
+    </p>
+
+    <div class="contact-links">
+
+        <a href="https://github.com/yan-dev01"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-button">
+
+            GitHub ↗
+
+        </a>
+
+        <button id="copy-discord" class="contact-button"
+                type="button">
+
+            Discord · mylastpromisefy
+
+        </button>
+
+    </div>
+
+    <p id="copy-feedback" aria-live="polite"></p>
+
+</section>
     </main>
 
     <footer>
